@@ -1,0 +1,6 @@
+{
+  "name": "CryoGrid — Cold-Chain Monitoring & IoT Startup Platform",
+  "description": "End-to-end cold-chain monitoring platform from ESP32/LoRa hardware telemetry and MQTT ingestion to Mean Kinetic Temperature compliance, alert escalation, fleet tracking, and startup blueprint.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
